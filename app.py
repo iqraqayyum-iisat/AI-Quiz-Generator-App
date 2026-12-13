@@ -21,7 +21,7 @@ with st.sidebar:
     )
     model = st.text_input(
         "Model",
-        value=os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"),
+        value=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
         help="Enter a model available on your Groq account.",
     )
 
